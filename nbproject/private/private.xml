@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/AddCourse.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/Student.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/DatabaseConnection.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/DatabaseProxy.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/StudentFactory.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/StudentDecorator.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/ScholarshipDecorator.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/StudentBuilder.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/IDatabase.java</file>
+            <file>file:/D:/dell/NetBeansProjects/StudentManagementSystem/src/studentmanagementsystem/AddStudent.java</file>
+        </group>
+    </open-files>
+</project-private>
